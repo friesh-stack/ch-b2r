@@ -1,2 +1,2 @@
-# ch-b2r
-Gästeportal ch-b2r.ch
+# literatur-news
+Literatur New aus allen Ländern
